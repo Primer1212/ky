@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Психолог Елизавета Симонова. Интегративный подход. Онлайн консультации.">
+    <title>Психолог Елизавета Симонова</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header">
+        <button class="burger-menu" id="burgerMenu" aria-label="Меню">
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+            <span class="burger-line"></span>
+        </button>
+        <nav class="nav" id="nav">
+            <a href="#hero" class="nav-link">Главная</a>
+            <a href="#about" class="nav-link">О себе</a>
+            <a href="#education" class="nav-link">Образование</a>
+            <a href="#services" class="nav-link">Услуги</a>
+            <a href="#contacts" class="nav-link">Контакты</a>
+        </nav>
+    </header>
+
+    
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-image">
+                    <img src="img/foto.jpg" alt="Елизавета Симонова">
+                </div>
+                <div class="hero-text">
+                    <h1 class="hero-title">Елизавета Симонова</h1>
+                    <p class="hero-subtitle">Психолог-консультант, кризисный психолог,<br>рилив-терапевт</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-light">Услуги</a>
+                        <a href="#contacts" class="btn btn-dark">Контакты</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="about" id="about">
+        <div class="about-banner">
+            Из ваших уязвимостей выйдет ваша сила
+        </div>
+        <div class="container about-container">
+            <div class="about-content">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about-text">
+                    <ul class="about-list">
+                        <li>— Более 200 часов личной терапии, позволяющей сохранять нейтральную и объективную позицию;</li>
+                        <li>— Регулярные супервизии и повышения квалификации;</li>
+                        <li>— Не идеализирую психотерапию, а выбираю её осознанно: как профессию, как ремесло, как путь и способ приносить пользу себе и другим;</li>
+                        <li>— Верю в каждого и в то, что выход есть всегда;</li>
+                    </ul>
+                    <div class="about-note">
+                        В своей работе я гарантирую конфиденциальность, эмоциональную безопасность и уважение к вашему выбору.
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="img/f2.jpg" alt="Елизавета Симонова">
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="education" id="education">
+        <div class="container">
+            <h2 class="section-title">Образование</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <h3 class="education-card-title">ПОВЫШЕНИЕ КВАЛИФИКАЦИИ</h3>
+                    <ul class="education-list">
+                        <li>— Институт практической психологии и супервизии им. О. Берг по программе повышения навыков психологического консультирования «Терапия как творчество»;</li>
+                        <li>— Институт практической психологии и супервизии им. О. Берг по программе «Кризисная психология»;</li>
+                        <li>— Семинар «Самооценка. Самоуважение. Идентичность. Выход из эмоциональной созависимости»;</li>
+                        <li>— Психологическое консультирование и психотерапия трудных жизненных ситуаций в подходе рилив-терапии;</li>
+                    </ul>
+                </div>
+                <div class="education-card">
+                    <h3 class="education-card-title">ОБРАЗОВАНИЕ</h3>
+                    <ul class="education-list">
+                        <li>— Институт практической психологии и супервизии им. О. Берг по программе «Практическая психология. Теория и практика». Психолог-консультант;</li>
+                        <li>— Тихоокеанский государственный университет по программе «Клиническая психология. Диагностика и консультирование»;</li>
+                    </ul>
+                </div>
+                
+                <div class="education-card education-card-diploma">
+                    <div class="diploma-slider">
+                        <div class="diploma-slider-container">
+                            <div class="diploma-slide active">
+                                <img src="img/d4.jpg" alt="Диплом 1" class="diploma-img">
+                            </div>
+                            <div class="diploma-slide">
+                                <img src="img/d2.jpg" alt="Диплом 2" class="diploma-img">
+                            </div>
+                            <div class="diploma-slide">
+                                <img src="img/d3.png" alt="Диплом 3" class="diploma-img">
+                            </div>
+                            <div class="diploma-slide">
+                                <img src="img/d1.jpg" alt="Диплом 4" class="diploma-img">
+                            </div>
+                        </div>
+                        <button class="diploma-nav diploma-prev" aria-label="Предыдущий диплом">‹</button>
+                        <button class="diploma-nav diploma-next" aria-label="Следующий диплом">›</button>
+                        <div class="diploma-dots">
+                            <span class="diploma-dot active" data-slide="0"></span>
+                            <span class="diploma-dot" data-slide="1"></span>
+                            <span class="diploma-dot" data-slide="2"></span>
+                            <span class="diploma-dot" data-slide="3"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="requests" id="requests">
+        <div class="container">
+            <h2 class="section-title-requests">С каким запросом можно<br>обратиться ко мне</h2>
+            <div class="requests-content">
+                <div class="requests-left">
+                    <div class="request-item">Детско-родительские отношения</div>
+                    <div class="request-item">Материнское выгорание</div>
+                    <div class="request-item">Взрослые дети алкоголиков</div>
+                    <div class="request-item">Эмоциональная созависимость</div>
+                    <div class="request-item">Низкая самооценка</div>
+                </div>
+                <div class="requests-center">
+                    <img src="img/f3.jpg" alt="Елизавета Симонова">
+                </div>
+                <div class="requests-right">
+                    <div class="request-item">Психологические травмы</div>
+                    <div class="request-item">Горе, утрата, измена, развод,<br>трагические события</div>
+                    <div class="request-item">Сложные чувства (вина, стыд,<br>злость, обида)</div>
+                    <div class="request-item">Отсутствие смыслов и ресурсов</div>
+                    <div class="request-item">Общее улучшение качества жизни и<br>формирование психологического благополучия</div>
+                </div>
+            </div>
+            
+            
+            <div class="requests-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-track" id="requestsCarousel">
+                        <div class="request-item">Детско-родительские отношения</div>
+                        <div class="request-item">Материнское выгорание</div>
+                        <div class="request-item">Взрослые дети алкоголиков</div>
+                        <div class="request-item">Эмоциональная созависимость</div>
+                        <div class="request-item">Низкая самооценка</div>
+                        <div class="request-item">Психологические травмы</div>
+                        <div class="request-item">Горе, утрата, измена, развод, трагические события</div>
+                        <div class="request-item">Сложные чувства (вина, стыд, злость, обида)</div>
+                        <div class="request-item">Отсутствие смыслов и ресурсов</div>
+                        <div class="request-item">Общее улучшение качества жизни и формирование психологического благополучия</div>
+                    </div>
+                </div>
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Мои услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3 class="service-title">Психологическое консультирование</h3>
+                    <ul class="service-list">
+                        <li>— Индивидуальный подход к вашей ситуации</li>
+                        <li>— Поддержка в сложных жизненных обстоятельствах</li>
+                        <li>— Помощь в принятии решений</li>
+                    </ul>
+                    <div class="service-info">
+                        <p><strong>Длительность:</strong> 60 минут</p>
+                        <p><strong>Стоимость:</strong> 2000 рублей</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-title">Проработка травмы в подходе рилив терапии</h3>
+                    <ul class="service-list">
+                        <li>— Работа с психологическими травмами</li>
+                        <li>— Проживание травматического опыта</li>
+                        <li>— Освобождение от негативных последствий травм</li>
+                    </ul>
+                    <div class="service-info">
+                        <p><strong>Длительность:</strong> +/- 120 минут</p>
+                        <p><strong>Стоимость:</strong> 4000 рублей</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-title">Кризисное консультирование при ЧС</h3>
+                    <ul class="service-list">
+                        <li>— Срочная психологическая помощь</li>
+                        <li>— Поддержка в критических ситуациях</li>
+                        <li>— Помощь в стабилизации состояния</li>
+                    </ul>
+                    <div class="service-info">
+                        <p><strong>Длительность:</strong> 50 минут</p>
+                        <p><strong>Стоимость:</strong> первая встреча безоплатно</p>
+                    </div>
+                </div>
+            </div>
+            <div class="services-button">
+                <a href="#contacts" class="btn btn-dark">Записаться</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title-faq">Ответы на часто задаваемые вопросы:</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Если нет конкретного запроса?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Так бывает и это нормально. Как только появится доверие и будет удовлетворена эмоциональная потребность поделиться текущими мыслями, запрос легко можно будет обнаружить.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Что такое рилив терапия?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Рилив-терапия - это российское направление психологического консультирования, основанное на проживании травматического опыта или события прошлого с целью избавления от негативных последствий травм.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Сколько сессий потребуется?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Количество сессий зависит от Вашего запроса, состояния и личного желания.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Формат работы?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Онлайн (zoom, teams, vk).</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Как производится оплата?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Вы осуществляете платеж по номеру счета до начала сессии. Я подтверждаю оплату чеком.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="contact" id="contacts">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-image">
+                    <img src="img/foto3.png" alt="Елизавета Симонова">
+                </div>
+                <div class="contact-info">
+                    <h2 class="contact-title">Связаться со мной</h2>
+                    <div class="contact-info-text">
+                        <p>Этот номер WhatsApp и Telegram: @liza_simonova_psy</p>
+                    </div>
+                    <div class="contact-buttons">
+                        <a href="https://t.me/liza_simonova_psy" target="_blank" class="contact-btn contact-btn-telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM16.64 8.8C16.49 10.38 15.84 14.22 15.51 15.99C15.37 16.74 15.09 16.99 14.83 17.02C14.25 17.07 13.81 16.64 13.25 16.27C12.37 15.69 11.87 15.33 11.02 14.77C10.03 14.12 10.67 13.76 11.24 13.18C11.39 13.03 13.95 10.7 14 10.49C14.0069 10.4582 14.006 10.4252 13.9973 10.3938C13.9886 10.3624 13.9724 10.3337 13.95 10.31C13.89 10.26 13.81 10.28 13.74 10.29C13.65 10.31 12.25 11.24 9.52 13.08C9.12 13.35 8.76 13.49 8.44 13.48C8.08 13.47 7.4 13.28 6.89 13.11C6.26 12.91 5.77 12.8 5.81 12.45C5.83 12.27 6.08 12.09 6.55 11.9C9.47 10.63 11.41 9.79 12.38 9.39C15.16 8.23 15.73 8.03 16.11 8.03C16.19 8.03 16.38 8.05 16.5 8.15C16.6 8.23 16.63 8.34 16.64 8.42C16.63 8.48 16.65 8.66 16.64 8.8Z" fill="white"/>
+                            </svg>
+                            <span>Telegram</span>
+                        </a>
+                        <a href="https://wa.me/" target="_blank" class="contact-btn contact-btn-whatsapp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67ZM8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z" fill="white"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="telegram-subscribe">
+                <p class="telegram-text">Подписывайтесь на мой Telegram-канал<br>"Лабиринты травм | Психология"</p>
+                <a href="#" target="_blank" class="btn-subscribe">Подписаться</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Симонова Елизавета. Все права защищены.</p>
+        </div>
+    </footer>
+
+    
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Наверх">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
